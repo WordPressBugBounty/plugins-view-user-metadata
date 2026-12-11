@@ -3,7 +3,7 @@ Contributors: SS88_UK
 Donate link: https://paypal.me/SS88/
 Tags: user meta, user meta data, user metadata, debug
 Requires at least: 4.7
-Tested up to: 7.1
+Tested up to: 7.2
 Stable tag: 1.3
 Requires PHP: 5.6
 License: GPLv2 or later
